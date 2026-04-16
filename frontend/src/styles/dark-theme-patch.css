@@ -1,0 +1,326 @@
+/* Stable theme layer: scoped only to authenticated workspace layout. */
+
+.workspace-layout {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.workspace-layout.theme-light {
+  background:
+    radial-gradient(circle at top left, rgba(230, 90, 79, 0.08), transparent 20%),
+    radial-gradient(circle at top right, rgba(41, 112, 255, 0.05), transparent 18%),
+    linear-gradient(180deg, #f8fafc 0%, #f2f5fa 36%, #eef2f7 100%);
+}
+
+.workspace-layout.theme-dark {
+  --bg: #0b1220;
+  --white: #101a2f;
+  --panel-white: rgba(11, 18, 32, 0.86);
+  --panel-border: rgba(148, 163, 184, 0.12);
+  --light-border: rgba(148, 163, 184, 0.10);
+  --panel-bg: rgba(14, 24, 43, 0.92);
+  --module-bg: rgba(18, 30, 53, 0.78);
+  --hover-bg: rgba(148, 163, 184, 0.08);
+  --active-bg: linear-gradient(180deg, rgba(192,57,43,0.20), rgba(230,90,79,0.10));
+  --active-border: rgba(240, 104, 88, 0.24);
+  --hover-border: rgba(240, 104, 88, 0.18);
+  --icon-bg: rgba(17, 28, 51, 0.88);
+  --gray-text: #94a3b8;
+  --gray-light: rgba(148, 163, 184, 0.48);
+  --gray-bg: rgba(30, 41, 59, 0.9);
+  --success-bg: rgba(20, 83, 45, 0.28);
+  --success-text: #86efac;
+  --warning-bg: rgba(133, 77, 14, 0.26);
+  --warning-text: #fde047;
+  --danger-bg: rgba(127, 29, 29, 0.26);
+  --danger-text: #fca5a5;
+  --info-bg: rgba(30, 58, 138, 0.26);
+  --info-text: #93c5fd;
+  --neutral-bg: rgba(51, 65, 85, 0.26);
+  --neutral-text: #e2e8f0;
+  --text: #e5edf9;
+  --text-secondary: #aebbd0;
+  --border: rgba(148, 163, 184, 0.16);
+  --shadow: 0 10px 24px rgba(2, 8, 23, 0.18);
+  --shadow-md: 0 18px 44px rgba(2, 8, 23, 0.22);
+  color-scheme: dark;
+  background:
+    radial-gradient(circle at top left, rgba(230, 90, 79, 0.10), transparent 18%),
+    radial-gradient(circle at top right, rgba(41, 112, 255, 0.08), transparent 18%),
+    linear-gradient(180deg, #08111f 0%, #0d1628 30%, #111c31 100%);
+}
+
+.workspace-layout.theme-dark .workspace-topbar {
+  background: rgba(8, 16, 29, 0.78) !important;
+  border-bottom-color: rgba(148, 163, 184, 0.10) !important;
+  box-shadow: 0 12px 32px rgba(2, 8, 23, 0.20) !important;
+}
+
+.workspace-layout.theme-dark .workspace-main-content {
+  background: transparent !important;
+}
+
+.workspace-layout.theme-dark .card,
+.workspace-layout.theme-dark .table-card,
+.workspace-layout.theme-dark .form-card,
+.workspace-layout.theme-dark .filters-card,
+.workspace-layout.theme-dark .stat-card,
+.workspace-layout.theme-dark .workspace-stat,
+.workspace-layout.theme-dark .workspace-panel,
+.workspace-layout.theme-dark .workspace-section,
+.workspace-layout.theme-dark .workspace-empty,
+.workspace-layout.theme-dark .empty-state,
+.workspace-layout.theme-dark .workspace-link-card,
+.workspace-layout.theme-dark .workspace-link-panel,
+.workspace-layout.theme-dark .workspace-list-item,
+.workspace-layout.theme-dark .workspace-check-item,
+.workspace-layout.theme-dark .workspace-segment,
+.workspace-layout.theme-dark .dropdown-menu,
+.workspace-layout.theme-dark .modal,
+.workspace-layout.theme-dark .modal-content,
+.workspace-layout.theme-dark .workspace-notifications-panel,
+.workspace-layout.theme-dark .workspace-notifications-header,
+.workspace-layout.theme-dark .workspace-notification-item,
+.workspace-layout.theme-dark .workspace-notifications-footer,
+.workspace-layout.theme-dark .workspace-module-detail,
+.workspace-layout.theme-dark .section-block,
+.workspace-layout.theme-dark .checklist-question,
+.workspace-layout.theme-dark .audit-item,
+.workspace-layout.theme-dark .comment-item,
+.workspace-layout.theme-dark .file-item,
+.workspace-layout.theme-dark .validation-stat,
+.workspace-layout.theme-dark .wow-stat-card,
+.workspace-layout.theme-dark .premium-note,
+.workspace-layout.theme-dark .card-premium-table,
+.workspace-layout.theme-dark .page-header,
+.workspace-layout.theme-dark .page-header-row,
+.workspace-layout.theme-dark .page-intro-card,
+.workspace-layout.theme-dark .page-intro-help,
+.workspace-layout.theme-dark .brand-mark,
+.workspace-layout.theme-dark .workspace-user-pill,
+.workspace-layout.theme-dark .workspace-module-tab,
+.workspace-layout.theme-dark .workspace-module-link,
+.workspace-layout.theme-dark .workspace-icon-btn,
+.workspace-layout.theme-dark .workspace-subnav,
+.workspace-layout.theme-dark .topbar-nav-arrow,
+.workspace-layout.theme-dark .btn.btn-outline,
+.workspace-layout.theme-dark .btn-secondary,
+.workspace-layout.theme-dark .btn-outline,
+.workspace-layout.theme-dark .form-control,
+.workspace-layout.theme-dark input,
+.workspace-layout.theme-dark select,
+.workspace-layout.theme-dark textarea,
+.workspace-layout.theme-dark .search-input {
+  background: linear-gradient(180deg, rgba(15, 27, 49, 0.96), rgba(11, 18, 32, 0.94)) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.workspace-layout.theme-dark .workspace-module-tab,
+.workspace-layout.theme-dark .workspace-module-link,
+.workspace-layout.theme-dark .nav-link,
+.workspace-layout.theme-dark .tab-btn,
+.workspace-layout.theme-dark .btn-outline,
+.workspace-layout.theme-dark .btn.btn-outline,
+.workspace-layout.theme-dark .btn-secondary,
+.workspace-layout.theme-dark .workspace-user-pill,
+.workspace-layout.theme-dark .workspace-icon-btn {
+  color: var(--text) !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab,
+.workspace-layout.theme-light .workspace-module-link,
+.workspace-layout.theme-light .nav-link,
+.workspace-layout.theme-light .tab-btn {
+  color: var(--text) !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab span,
+.workspace-layout.theme-light .workspace-module-link span,
+.workspace-layout.theme-light .nav-link span,
+.workspace-layout.theme-light .tab-btn span,
+.workspace-layout.theme-light .workspace-module-tab svg,
+.workspace-layout.theme-light .workspace-module-link svg,
+.workspace-layout.theme-light .nav-link svg,
+.workspace-layout.theme-light .tab-btn svg,
+.workspace-layout.theme-dark .workspace-module-tab span,
+.workspace-layout.theme-dark .workspace-module-link span,
+.workspace-layout.theme-dark .nav-link span,
+.workspace-layout.theme-dark .tab-btn span,
+.workspace-layout.theme-dark .workspace-module-tab svg,
+.workspace-layout.theme-dark .workspace-module-link svg,
+.workspace-layout.theme-dark .nav-link svg,
+.workspace-layout.theme-dark .tab-btn svg {
+  opacity: 1 !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab.active,
+.workspace-layout.theme-light .workspace-module-link.active,
+.workspace-layout.theme-light .nav-link.active,
+/*.workspace-layout.theme-light .tab-btn.active,*/
+.workspace-layout.theme-light .workspace-segment.is-active {
+  background: linear-gradient(180deg, #fff1ef, #ffe6e1) !important;
+  color: var(--red) !important;
+  border-color: rgba(192, 57, 43, 0.18) !important;
+}
+
+.workspace-layout.theme-dark .workspace-module-tab.active,
+.workspace-layout.theme-dark .workspace-module-link.active,
+.workspace-layout.theme-dark .nav-link.active,
+.workspace-layout.theme-dark .tab-btn.active,
+.workspace-layout.theme-dark .workspace-segment.is-active {
+  background: linear-gradient(180deg, rgba(192, 57, 43, 0.28), rgba(230, 90, 79, 0.12)) !important;
+  color: #ffe2dd !important;
+  border-color: rgba(240, 104, 88, 0.24) !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab.active span,
+.workspace-layout.theme-light .workspace-module-link.active span,
+.workspace-layout.theme-light .nav-link.active span,
+/*.workspace-layout.theme-light .tab-btn.active span,*/
+.workspace-layout.theme-light .workspace-module-tab.active svg,
+.workspace-layout.theme-light .workspace-module-link.active svg,
+.workspace-layout.theme-light .nav-link.active svg,
+/*.workspace-layout.theme-light .tab-btn.active svg {*/
+/*  color: var(--red) !important;*/
+/*  fill: none;*/
+/*}*/
+
+.workspace-layout.theme-dark .workspace-module-tab.active span,
+.workspace-layout.theme-dark .workspace-module-link.active span,
+.workspace-layout.theme-dark .nav-link.active span,
+.workspace-layout.theme-dark .tab-btn.active span,
+.workspace-layout.theme-dark .workspace-module-tab.active svg,
+.workspace-layout.theme-dark .workspace-module-link.active svg,
+.workspace-layout.theme-dark .nav-link.active svg,
+.workspace-layout.theme-dark .tab-btn.active svg {
+  color: #f97066 !important;
+  fill: none;
+}
+
+.workspace-layout.theme-light .workspace-module-tab:hover,
+.workspace-layout.theme-light .workspace-module-link:hover,
+.workspace-layout.theme-light .workspace-icon-btn:hover,
+.workspace-layout.theme-light .workspace-link-card:hover,
+.workspace-layout.theme-light .workspace-link-panel:hover,
+.workspace-layout.theme-light .workspace-list-item:hover,
+.workspace-layout.theme-light .workspace-check-item:hover,
+.workspace-layout.theme-light .workspace-notification-item:hover,
+.workspace-layout.theme-light .audit-item:hover,
+.workspace-layout.theme-light .card:hover,
+.workspace-layout.theme-light .table-card:hover,
+.workspace-layout.theme-light .form-card:hover,
+.workspace-layout.theme-light .filters-card:hover,
+.workspace-layout.theme-light .stat-card:hover,
+.workspace-layout.theme-light .validation-stat:hover {
+  background: #ffffff !important;
+  border-color: rgba(192, 57, 43, 0.14) !important;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.10) !important;
+}
+
+.workspace-layout.theme-dark .workspace-module-tab:hover,
+.workspace-layout.theme-dark .workspace-module-link:hover,
+.workspace-layout.theme-dark .workspace-icon-btn:hover,
+.workspace-layout.theme-dark .workspace-link-card:hover,
+.workspace-layout.theme-dark .workspace-link-panel:hover,
+.workspace-layout.theme-dark .workspace-list-item:hover,
+.workspace-layout.theme-dark .workspace-check-item:hover,
+.workspace-layout.theme-dark .workspace-notification-item:hover,
+.workspace-layout.theme-dark .audit-item:hover,
+.workspace-layout.theme-dark .card:hover,
+.workspace-layout.theme-dark .table-card:hover,
+.workspace-layout.theme-dark .form-card:hover,
+.workspace-layout.theme-dark .filters-card:hover,
+.workspace-layout.theme-dark .stat-card:hover,
+.workspace-layout.theme-dark .validation-stat:hover {
+  background: linear-gradient(180deg, rgba(19, 34, 61, 0.98), rgba(15, 27, 49, 0.96)) !important;
+  border-color: rgba(240, 104, 88, 0.18) !important;
+  box-shadow: 0 18px 44px rgba(2, 8, 23, 0.24) !important;
+}
+
+.workspace-layout.theme-dark,
+.workspace-layout.theme-dark h1,
+.workspace-layout.theme-dark h2,
+.workspace-layout.theme-dark h3,
+.workspace-layout.theme-dark h4,
+.workspace-layout.theme-dark h5,
+.workspace-layout.theme-dark h6,
+.workspace-layout.theme-dark p,
+.workspace-layout.theme-dark span,
+.workspace-layout.theme-dark label,
+.workspace-layout.theme-dark th,
+.workspace-layout.theme-dark td,
+.workspace-layout.theme-dark li,
+.workspace-layout.theme-dark .page-title,
+.workspace-layout.theme-dark .card-title,
+.workspace-layout.theme-dark .workspace-user-name,
+.workspace-layout.theme-dark .topbar-title,
+.workspace-layout.theme-dark .dropdown-title {
+  color: var(--text);
+}
+
+.workspace-layout.theme-dark .workspace-user-role,
+.workspace-layout.theme-dark .topbar-subtitle,
+.workspace-layout.theme-dark .dropdown-subtitle,
+.workspace-layout.theme-dark .page-subtitle,
+.workspace-layout.theme-dark .page-intro-main p,
+.workspace-layout.theme-dark .page-intro-help,
+.workspace-layout.theme-dark .workspace-muted,
+.workspace-layout.theme-dark .workspace-stat-hint,
+.workspace-layout.theme-dark .workspace-segment-text,
+.workspace-layout.theme-dark .workspace-item-meta,
+.workspace-layout.theme-dark .audit-item-meta,
+.workspace-layout.theme-dark .comment-meta,
+.workspace-layout.theme-dark .workspace-breadcrumb-link,
+.workspace-layout.theme-dark .workspace-breadcrumb-current,
+.workspace-layout.theme-dark .workspace-breadcrumb-separator,
+.workspace-layout.theme-dark .empty-state,
+.workspace-layout.theme-dark .help-text {
+  color: var(--text-secondary) !important;
+}
+
+.workspace-layout.theme-dark table thead th {
+  background: rgba(15, 23, 42, 0.92) !important;
+}
+
+.workspace-layout.theme-dark table tbody tr:hover,
+.workspace-layout.theme-dark .table-row:hover {
+  background: rgba(148, 163, 184, 0.04) !important;
+}
+
+.workspace-layout.theme-dark table th,
+.workspace-layout.theme-dark table td,
+.workspace-layout.theme-dark .divider,
+.workspace-layout.theme-dark .history-item,
+.workspace-layout.theme-dark .dropdown-header,
+.workspace-layout.theme-dark tbody tr,
+.workspace-layout.theme-dark thead th,
+.workspace-layout.theme-dark .section-block,
+.workspace-layout.theme-dark .modal-header,
+.workspace-layout.theme-dark .modal-footer {
+  border-color: var(--border) !important;
+}
+
+.workspace-layout.theme-dark .theme-toggle-btn {
+  background: rgba(17, 28, 51, 0.94) !important;
+  color: #ffd7d2 !important;
+}
+
+.workspace-layout.theme-light .theme-toggle-btn {
+  background: #ffffff !important;
+  color: var(--text) !important;
+}
+
+.theme-toggle-btn svg {
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle-btn:hover svg {
+  transform: rotate(-12deg);
+}
+
+/* Keep auth screens untouched. */
+body.login-route-active,
+body.login-route-active [class*='login-'],
+body.login-route-active [class*='auth-'] {
+  color-scheme: light !important;
+}

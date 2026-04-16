@@ -1,0 +1,351 @@
+/* Final UI repair layer
+   Scope only to authenticated workspace so login/registration stay untouched.
+   Keep light theme clean and readable; avoid global body overrides. */
+
+.workspace-layout {
+  --repair-surface: #ffffff;
+  --repair-surface-soft: #f8fafc;
+  --repair-surface-warm: #fff7f5;
+  --repair-text: #111827;
+  --repair-text-secondary: #667085;
+  --repair-border: rgba(15, 23, 42, 0.10);
+  --repair-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.workspace-layout.theme-light {
+  background:
+    radial-gradient(circle at top left, rgba(230, 90, 79, 0.08), transparent 20%),
+    radial-gradient(circle at top right, rgba(41, 112, 255, 0.05), transparent 18%),
+    linear-gradient(180deg, #f8fafc 0%, #f2f5fa 36%, #eef2f7 100%);
+  color: var(--repair-text);
+}
+
+.workspace-layout.theme-light .workspace-main-content,
+.workspace-layout.theme-light .workspace-page,
+.workspace-layout.theme-light .main-content {
+  background: transparent !important;
+}
+
+.workspace-layout.theme-light .card,
+.workspace-layout.theme-light .modal,
+.workspace-layout.theme-light .dropdown-menu,
+.workspace-layout.theme-light .table-card,
+.workspace-layout.theme-light .filters-card,
+.workspace-layout.theme-light .form-card,
+.workspace-layout.theme-light .page-intro-shell,
+.workspace-layout.theme-light .workspace-stat,
+.workspace-layout.theme-light .workspace-list-item,
+.workspace-layout.theme-light .workspace-check-item,
+.workspace-layout.theme-light .workspace-link-card,
+.workspace-layout.theme-light .workspace-link-panel,
+.workspace-layout.theme-light .workspace-segment,
+.workspace-layout.theme-light .workspace-empty-state,
+.workspace-layout.theme-light .workspace-skeleton-card,
+.workspace-layout.theme-light .workspace-skeleton-row,
+.workspace-layout.theme-light .workspace-notifications-panel,
+.workspace-layout.theme-light .workspace-notifications-header,
+.workspace-layout.theme-light .workspace-notification-item,
+.workspace-layout.theme-light .workspace-notifications-footer,
+.workspace-layout.theme-light .workspace-panel,
+.workspace-layout.theme-light .workspace-section,
+.workspace-layout.theme-light .workspace-module-detail,
+.workspace-layout.theme-light .section-block,
+.workspace-layout.theme-light .page-header,
+.workspace-layout.theme-light .page-header-row,
+.workspace-layout.theme-light .page-intro-card,
+.workspace-layout.theme-light .page-intro-help,
+.workspace-layout.theme-light .workspace-user-pill,
+.workspace-layout.theme-light .workspace-module-tab,
+.workspace-layout.theme-light .workspace-module-link,
+.workspace-layout.theme-light .workspace-icon-btn,
+.workspace-layout.theme-light .workspace-subnav,
+.workspace-layout.theme-light .topbar-nav-arrow,
+.workspace-layout.theme-light .btn.btn-outline,
+.workspace-layout.theme-light .btn-secondary,
+.workspace-layout.theme-light .btn-outline,
+.workspace-layout.theme-light .form-control,
+.workspace-layout.theme-light input,
+.workspace-layout.theme-light select,
+.workspace-layout.theme-light textarea,
+.workspace-layout.theme-light .search-input,
+.workspace-layout.theme-light .audit-item,
+.workspace-layout.theme-light .comment-item,
+.workspace-layout.theme-light .file-item,
+.workspace-layout.theme-light .validation-stat,
+.workspace-layout.theme-light .wow-stat-card,
+.workspace-layout.theme-light .premium-note,
+.workspace-layout.theme-light .card-premium-table {
+  background: var(--repair-surface) !important;
+  color: var(--repair-text) !important;
+  border-color: var(--repair-border) !important;
+  box-shadow: var(--repair-shadow) !important;
+}
+
+.workspace-layout.theme-light .page-intro-card {
+  background: linear-gradient(135deg, #ffffff 0%, #fff7f5 100%) !important;
+}
+
+.workspace-layout.theme-light .workspace-notification-item.is-unread,
+.workspace-layout.theme-light .page-intro-help,
+.workspace-layout.theme-light .workspace-module-detail {
+  background: #fcfdff !important;
+}
+
+.workspace-layout.theme-light .page-intro-main h1,
+.workspace-layout.theme-light .page-header h1,
+.workspace-layout.theme-light .card-title,
+.workspace-layout.theme-light .workspace-item-title,
+.workspace-layout.theme-light .workspace-stat-value,
+.workspace-layout.theme-light .workspace-stat-label,
+.workspace-layout.theme-light .workspace-callout-title,
+.workspace-layout.theme-light .workspace-user-name,
+.workspace-layout.theme-light .empty-state h3,
+.workspace-layout.theme-light .audit-item-title,
+.workspace-layout.theme-light .modal-title,
+.workspace-layout.theme-light .dropdown-item,
+.workspace-layout.theme-light .table-wrap table,
+.workspace-layout.theme-light .table-wrap th,
+.workspace-layout.theme-light .table-wrap td,
+.workspace-layout.theme-light .page-title,
+.workspace-layout.theme-light h1,
+.workspace-layout.theme-light h2,
+.workspace-layout.theme-light h3,
+.workspace-layout.theme-light h4,
+.workspace-layout.theme-light h5,
+.workspace-layout.theme-light h6 {
+  color: var(--repair-text) !important;
+}
+
+.workspace-layout.theme-light .page-intro-main p,
+.workspace-layout.theme-light .page-intro-eyebrow,
+.workspace-layout.theme-light .workspace-muted,
+.workspace-layout.theme-light .workspace-stat-hint,
+.workspace-layout.theme-light .workspace-date-meta,
+.workspace-layout.theme-light .workspace-user-role,
+.workspace-layout.theme-light .workspace-notification-actor,
+.workspace-layout.theme-light .workspace-notification-date,
+.workspace-layout.theme-light .audit-item-meta,
+.workspace-layout.theme-light .page-header p,
+.workspace-layout.theme-light .form-label,
+.workspace-layout.theme-light label,
+.workspace-layout.theme-light .topbar-subtitle,
+.workspace-layout.theme-light p,
+.workspace-layout.theme-light span,
+.workspace-layout.theme-light th,
+.workspace-layout.theme-light td,
+.workspace-layout.theme-light li {
+  color: var(--repair-text-secondary);
+}
+
+.workspace-layout.theme-light .page-intro-main h1,
+.workspace-layout.theme-light .page-header h1,
+.workspace-layout.theme-light .workspace-item-title,
+.workspace-layout.theme-light .workspace-stat-value,
+.workspace-layout.theme-light .workspace-stat-label,
+.workspace-layout.theme-light .workspace-user-name,
+.workspace-layout.theme-light .audit-item-title,
+.workspace-layout.theme-light .page-title,
+.workspace-layout.theme-light .workspace-module-tab,
+.workspace-layout.theme-light .workspace-module-link,
+.workspace-layout.theme-light .nav-link,
+.workspace-layout.theme-light .tab-btn,
+.workspace-layout.theme-light .workspace-module-tab span,
+.workspace-layout.theme-light .workspace-module-link span,
+.workspace-layout.theme-light .nav-link span,
+.workspace-layout.theme-light .tab-btn span,
+.workspace-layout.theme-light .workspace-module-tab svg,
+.workspace-layout.theme-light .workspace-module-link svg,
+.workspace-layout.theme-light .nav-link svg,
+.workspace-layout.theme-light .tab-btn svg,
+.workspace-layout.theme-light .workspace-icon-btn,
+.workspace-layout.theme-light .workspace-user-pill,
+.workspace-layout.theme-light .workspace-user-pill * {
+  color: var(--repair-text) !important;
+  opacity: 1 !important;
+}
+
+.workspace-layout.theme-light .workspace-action-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) !important;
+  gap: 14px !important;
+}
+
+.workspace-layout.theme-light .workspace-action-card {
+  display: grid !important;
+  gap: 12px !important;
+  align-content: start !important;
+  min-height: 184px !important;
+  padding: 18px !important;
+  text-decoration: none !important;
+  color: var(--repair-text) !important;
+  border: 1px solid var(--repair-border) !important;
+  border-radius: 18px !important;
+  background: var(--repair-surface) !important;
+  box-shadow: var(--repair-shadow) !important;
+}
+
+.workspace-layout.theme-light .workspace-action-card-danger {
+  background: linear-gradient(180deg, #ffffff 0%, #fff5f3 100%) !important;
+}
+.workspace-layout.theme-light .workspace-action-card-warning {
+  background: linear-gradient(180deg, #ffffff 0%, #fffaf1 100%) !important;
+}
+.workspace-layout.theme-light .workspace-action-card-info {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%) !important;
+}
+.workspace-layout.theme-light .workspace-action-card-success {
+  background: linear-gradient(180deg, #ffffff 0%, #f4fff8 100%) !important;
+}
+
+.workspace-layout.theme-light .workspace-action-card:hover,
+.workspace-layout.theme-light .workspace-list-item:hover,
+.workspace-layout.theme-light .workspace-check-item:hover,
+.workspace-layout.theme-light .workspace-link-card:hover,
+.workspace-layout.theme-light .workspace-link-panel:hover,
+.workspace-layout.theme-light .audit-item:hover,
+.workspace-layout.theme-light .card:hover,
+.workspace-layout.theme-light .table-card:hover,
+.workspace-layout.theme-light .form-card:hover,
+.workspace-layout.theme-light .filters-card:hover,
+.workspace-layout.theme-light .stat-card:hover,
+.workspace-layout.theme-light .validation-stat:hover {
+  transform: translateY(-1px);
+  background: #ffffff !important;
+  border-color: rgba(192, 57, 43, 0.14) !important;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.10) !important;
+}
+
+.workspace-layout.theme-light .workspace-action-card-top,
+.workspace-layout.theme-light .workspace-chip-row,
+.workspace-layout.theme-light .page-intro-actions,
+.workspace-layout.theme-light .workspace-side-actions {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.workspace-layout.theme-light .workspace-action-card-link {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  color: var(--red) !important;
+  font-weight: 700;
+}
+
+.workspace-layout.theme-light .workspace-link-panel-icon {
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: 14px !important;
+  background: #fff0ed !important;
+  color: var(--red) !important;
+  display: grid !important;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.workspace-layout.theme-light .workspace-date-pill,
+.workspace-layout.theme-light .workspace-info-row,
+.workspace-layout.theme-light .workspace-segment-text,
+.workspace-layout.theme-light .workspace-empty-state-text,
+.workspace-layout.theme-light .workspace-inline-check {
+  color: var(--repair-text-secondary) !important;
+}
+
+.workspace-layout.theme-light .workspace-date-pill {
+  background: var(--repair-surface-soft) !important;
+  border-color: var(--repair-border) !important;
+}
+
+.workspace-layout.theme-light .workspace-topbar {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab,
+.workspace-layout.theme-light .workspace-icon-btn,
+.workspace-layout.theme-light .workspace-user-pill,
+.workspace-layout.theme-light .workspace-module-link,
+.workspace-layout.theme-light .topbar-nav-shell,
+.workspace-layout.theme-light .nav-group,
+.workspace-layout.theme-light .topbar-nav-arrow,
+.workspace-layout.theme-light .btn-outline,
+.workspace-layout.theme-light .btn-ghost,
+.workspace-layout.theme-light .tab-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%) !important;
+  color: var(--repair-text) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.workspace-layout.theme-light .topbar-title {
+  color: var(--repair-text) !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab.active,
+.workspace-layout.theme-light .workspace-module-link.active,
+.workspace-layout.theme-light .nav-link.active,
+.workspace-layout.theme-light .tab-btn.active,
+.workspace-layout.theme-light .workspace-segment.is-active {
+  color: var(--red) !important;
+  background: linear-gradient(180deg, #fff0ed 0%, #ffe6e1 100%) !important;
+  border-color: rgba(192, 57, 43, 0.18) !important;
+}
+
+.workspace-layout.theme-light .workspace-module-tab.active span,
+.workspace-layout.theme-light .workspace-module-link.active span,
+.workspace-layout.theme-light .nav-link.active span,
+.workspace-layout.theme-light .tab-btn.active span,
+.workspace-layout.theme-light .workspace-module-tab.active svg,
+.workspace-layout.theme-light .workspace-module-link.active svg,
+.workspace-layout.theme-light .nav-link.active svg,
+.workspace-layout.theme-light .tab-btn.active svg {
+  color: var(--red) !important;
+}
+
+.workspace-layout.theme-light .form-control,
+.workspace-layout.theme-light input.form-control,
+.workspace-layout.theme-light select.form-control,
+.workspace-layout.theme-light textarea.form-control,
+.workspace-layout.theme-light .search-bar input,
+.workspace-layout.theme-light .topbar-search input,
+.workspace-layout.theme-light .question-text-input,
+.workspace-layout.theme-light .section-title-input,
+.workspace-layout.theme-light .yesno-btn,
+.workspace-layout.theme-light select,
+.workspace-layout.theme-light input,
+.workspace-layout.theme-light textarea {
+  background: #ffffff !important;
+  color: var(--repair-text) !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+}
+
+.workspace-layout.theme-light .form-control:focus,
+.workspace-layout.theme-light .search-bar input:focus,
+.workspace-layout.theme-light .topbar-search input:focus,
+.workspace-layout.theme-light .question-text-input:focus,
+.workspace-layout.theme-light select:focus,
+.workspace-layout.theme-light input:focus,
+.workspace-layout.theme-light textarea:focus {
+  border-color: rgba(180, 35, 24, 0.55) !important;
+  box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.08);
+}
+
+/* Keep auth pages isolated from workspace repair rules */
+.login-shell,
+.login-card,
+.login-helper-panel,
+.login-stack,
+.login-tabs {
+  color: initial;
+}
+
+.login-shell .tab-btn,
+.login-shell .btn-outline,
+.login-shell .btn-ghost {
+  background: #ffffff !important;
+}

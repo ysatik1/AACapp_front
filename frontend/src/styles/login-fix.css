@@ -1,0 +1,63 @@
+/* CRITICAL FIX: Пропадающий текст на кнопках логина */
+
+/* Применяем к ЛЮБЫМ кнопкам внутри login-shell */
+.login-shell button,
+.login-shell .btn,
+.login-shell .tab-btn,
+body.login-route-active button,
+body.login-route-active .btn,
+body.login-route-active .tab-btn {
+  color: #1f2937 !important;
+  -webkit-text-fill-color: #1f2937 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: none !important;
+}
+
+/* Белый текст для primary и active */
+.login-shell .btn-primary,
+.login-shell .btn-primary *,
+.login-shell .tab-btn.active,
+.login-shell .tab-btn.active *,
+body.login-route-active .btn-primary,
+body.login-route-active .btn-primary *,
+body.login-route-active .tab-btn.active,
+body.login-route-active .tab-btn.active * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* КРИТИЧНО: Принудительная видимость при всех состояниях */
+.login-shell button:hover,
+.login-shell button:active,
+.login-shell button:focus,
+.login-shell .btn:hover,
+.login-shell .btn:active,
+.login-shell .btn:focus,
+.login-shell .tab-btn:hover,
+.login-shell .tab-btn:active,
+.login-shell .tab-btn:focus {
+  color: inherit !important;
+  -webkit-text-fill-color: inherit !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Дочерние элементы (span, svg) */
+.login-shell button *,
+.login-shell .btn *,
+.login-shell .tab-btn * {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Состояние disabled */
+.login-shell button:disabled,
+.login-shell button:disabled * {
+  opacity: 0.5 !important;
+  color: #9ca3af !important;
+  -webkit-text-fill-color: #9ca3af !important;
+}
+
